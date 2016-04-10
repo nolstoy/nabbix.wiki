@@ -104,5 +104,5 @@ Nabbix can monitor the number of files in a directory using the NabbixFileCount 
 
 # Limitations
 
-1. This has only been tested on Zabbix 1.8.
+1. Currently, this has only been tested on Zabbix 1.8.
 2. The Metrics Items collect samples for 60 seconds before purging samples from memory. This can result in very large memory usage for prolonged high rates of requests ~ 100,000+ requests per second. 
