@@ -29,6 +29,8 @@ Create a class with properties and assign NabbiItem attributes to the properties
         }
     }
 
+Add the item to Zabbix.
+
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/float.png)
 
 ## Performance Counters
