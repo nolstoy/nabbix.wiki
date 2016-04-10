@@ -9,24 +9,27 @@ Nabbix is a passive agent that responds to TCP requests from the Zabbix Server.
 Here's a complete example that monitors a single long value that is
 incremented once.
 
-private class MyCounter
-{
-  private long _incrementing;
-  internal void Increment() { Interlocked.Increment(ref _incrementing); }
 
-  [NabbixItem("long_example")]
-  public long Incrementing => Interlocked.Read(ref _incrementing);
-}
+    private class MyCounter
+    {
+       private long _incrementing;
+       internal void Increment() { Interlocked.Increment(ref _incrementing); }
 
-private static void Main()
-{
-    var counters = new MyCounter();
-    var agent = new NabbixAgent(10052, counters);
-    counters.Increment();
-    // Wait for Zabbix to passively check the counter.
-    Console.ReadKey();
-    agent.Stop();
-}
+       [NabbixItem("long_example")]
+       public long Incrementing => Interlocked.Read(ref _incrementing);
+    }
+
+
+    private static void Main()
+    {
+       var counters = new MyCounter();
+       var agent = new NabbixAgent(10052, counters);
+       counters.Increment();
+       // Wait for Zabbix to passively check the counter.
+       Console.ReadKey();
+       agent.Stop();
+    }
+
 
 ## Base Types
 
