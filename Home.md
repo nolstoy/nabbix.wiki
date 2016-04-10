@@ -81,13 +81,24 @@ CPU Performance Counter
 
 ## Disk Space - NabbixDiskSpace + NabbixDiskSpaceItem
 
-Nabbix can monitor total disk space, free disk space and the volume label of the disk using the NabbixDiskSpace classes
+Nabbix can monitor total disk space, free disk space and the volume label of the disk using the NabbixDiskSpace  and NabbixDiskSpaceItem classes.
 
-        [NabbixDiskSpaceItem("c_available_free", "c_total_free", "c_total_size", "c_volume_label")]
+        [NabbixDiskSpaceItem("c_available_free", "c_total_free", "c_total_size", 
+              "c_volume_label")]
         public NabbixDiskSpace DiskSpace { get; } = new NabbixDiskSpace(@"C");
 
 
 ## File Count
+
+Nabbix can monitor the number of files in a directory using the NabbixFileCount and NabbixFileCountItem classes.
+
+        [NabbixFileCountItem("all_files")]
+        public NabbixFileCount NabbixAllFiles { get; } = new NabbixFileCount(@"C:\git\nabbix");
+
+        [NabbixFileCountItem("csharp_files")]
+        public NabbixFileCount NabbixFiles { get; } = new NabbixFileCount(@"C:\git\nabbix", "*.cs");
+
+
 ## Metrics Items
 
 
