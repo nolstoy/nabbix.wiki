@@ -28,6 +28,9 @@ Create a class with properties and assign NabbiItem attributes to the properties
             set { lock (_floatLockObj) _float = value; }
         }
     }
+
+![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/float.png)
+
 ## Performance Counters
 
 ## Metrics Items
