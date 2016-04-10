@@ -69,9 +69,9 @@ https://www.zabbix.com/documentation/1.8/manual/config/windows_performance_count
 
 Examples: 
 
-perf_counter["\Memory\Available Bytes"] 
-perf_counter["\Memory\Committed Bytes"] 
-perf_counter["\Processor Information(_Total)\% Processor Time"] 
+* perf_counter["\Memory\Available Bytes"] 
+* perf_counter["\Memory\Committed Bytes"] 
+* perf_counter["\Processor Information(_Total)\% Processor Time"] 
 
 Memory Performance Counters
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_counters.png)
