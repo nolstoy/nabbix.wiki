@@ -64,6 +64,15 @@ Add the item to Zabbix.
 
 The NabbixAgent automatically responds to any performance counter queries.
 
+The format of the Zabbix keys is the same as the first example from the Zabbix documentation:
+https://www.zabbix.com/documentation/1.8/manual/config/windows_performance_counters
+
+Examples: 
+
+perf_counter["\Memory\Available Bytes"] 
+perf_counter["\Memory\Committed Bytes"] 
+perf_counter["\Processor Information(_Total)\% Processor Time"] 
+
 Memory Performance Counters
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_counters.png)
 
