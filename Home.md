@@ -79,6 +79,15 @@ Memory Performance Counters
 CPU Performance Counter
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_counters_cpu.png)
 
+## Disk Space - NabbixDiskSpace + NabbixDiskSpaceItem
+
+Nabbix can monitor total disk space, free disk space and the volume label of the disk using the NabbixDiskSpace classes
+
+        [NabbixDiskSpaceItem("c_available_free", "c_total_free", "c_total_size", "c_volume_label")]
+        public NabbixDiskSpace DiskSpace { get; } = new NabbixDiskSpace(@"C");
+
+
+## File Count
 ## Metrics Items
 
 
