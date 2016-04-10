@@ -6,18 +6,42 @@ Nabbix is a passive agent that responds to TCP requests from the Zabbix Server.
 
 # Monitoring 
 
+Here's a complete example that monitors a single long value that is
+incremented once.
+
+private class MyCounter
+{
+  private long _incrementing;
+  internal void Increment() { Interlocked.Increment(ref _incrementing); }
+
+  [NabbixItem("long_example")]
+  public long Incrementing => Interlocked.Read(ref _incrementing);
+}
+
+private static void Main()
+{
+    var counters = new MyCounter();
+    var agent = new NabbixAgent(10052, counters);
+    counters.Increment();
+    // Wait for Zabbix to passively check the counter.
+    Console.ReadKey();
+    agent.Stop();
+}
+
 ## Base Types
 
 Nabbix can monitor .Net base types such as int, long, float, double and decimal.
 
 Create a class with properties and assign NabbiItem attributes to the properties.
 
-    // It's acceptable to have any number of properties and NabbixItems
+    // It's fine to have any number of properties and NabbixItems 
+    // on a single class.
     public class FloatCounter
     {    
+        // It's important to synchronize access to the float. The Zabbix 
+        // passive checks will be querying the value of the base types in
+        // parallel with updates being made to them from your application.
         private float _float;
-        // It's important to synchronize access to the float. The Zabbix passive checks will be querying
-        // the value of the base types in parallel with updates to them.
         private readonly object _floatLockObj = new object();
 
         // float_example is the key configured in zabbix for this item.
