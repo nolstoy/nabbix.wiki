@@ -62,5 +62,18 @@ Add the item to Zabbix.
 
 ## Performance Counters
 
+The NabbixAgent automatically responds to any performance counter queries.
+
+Memory Performance Counters
+![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_counters.png)
+
+CPU Performance Counter
+![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_counters_cpu.png)
+
 ## Metrics Items
 
+
+# Limitations
+
+1. This has only been tested on Zabbix 1.8.
+2. The Metrics Items collect samples for 60 seconds before purging samples from memory. This can result in very large memory usage for prolonged high rates of requests ~ 100,000+ requests per second. 
