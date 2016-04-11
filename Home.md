@@ -60,11 +60,11 @@ Add the item to Zabbix.
 
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/float.png)
 
-## Performance Counters
+## Windows Performance Counters
 
-The NabbixAgent automatically responds to any performance counter queries.
+The NabbixAgent includes support for Windows Performance Counters.
 
-The format of the Zabbix keys is the same as the first example from the Zabbix documentation:
+The format of Zabbix keys for Windows Performance Counters is the same as the first example from the Zabbix documentation:
 https://www.zabbix.com/documentation/1.8/manual/config/windows_performance_counters
 
 Examples: 
