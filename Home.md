@@ -118,23 +118,23 @@ View the item results.
 ### All Perf configuration items
 
 Here is the full list of possible Perf Metric configuration items.
-<prefix>_fifteen_minute_rate
-<prefix>_five_minute_rate
-<prefix>_one_minute_rate
-<prefix>_mean_rate
-<prefix>_meter_count
-<prefix>_sample_max
-<prefix>_sample_mean
-<prefix>_sample_min
-<prefix>_max
-<prefix>_mean
-<prefix>_min
-<prefix>_percentile_75
-<prefix>_percentile_90
-<prefix>_percentile_95
-<prefix>_percentile_99
-<prefix>_currently_executing_count
-<prefix>_oldest_request
+* <prefix>_fifteen_minute_rate
+* <prefix>_five_minute_rate
+* <prefix>_one_minute_rate
+* <prefix>_mean_rate
+* <prefix>_meter_count
+* <prefix>_sample_max
+* <prefix>_sample_mean
+* <prefix>_sample_min
+* <prefix>_max
+* <prefix>_mean
+* <prefix>_min
+* <prefix>_percentile_75
+* <prefix>_percentile_90
+* <prefix>_percentile_95
+* <prefix>_percentile_99
+* <prefix>_currently_executing_count
+* <prefix>_oldest_request
 
 
 ## Metrics Items - Size Metrics
