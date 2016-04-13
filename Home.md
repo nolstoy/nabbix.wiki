@@ -4,6 +4,8 @@ Nabbix is a passive agent that responds to TCP requests from the Zabbix Server.
 
 ![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/overview.png)
 
+Nabbix has been tested with Zabbix 3.0, 2.4, 2.2, 2.0 and 1.8.
+
 # Monitoring 
 
 Here's a complete example that monitors a single long value that is
@@ -148,5 +150,4 @@ These measure the average size of a counter over time.
 # Limitations
 
 1. The documentation needs some work. This is a first draft.
-2. This has only been tested on Zabbix 1.8. 
-3. The Metrics Items collect samples for 60 seconds before purging samples from memory. This can result in very large memory usage for prolonged high rates of requests ~ 100,000+ requests per second. 
+2. The Metrics Items collect samples for 60 seconds before purging samples from memory. This can result in very large memory usage for prolonged high rates of requests ~ 100,000+ requests per second. 
