@@ -101,51 +101,6 @@ Nabbix can monitor the number of files in a directory using the NabbixFileCount 
         public NabbixFileCount NabbixFiles { get; } = new NabbixFileCount(@"C:\git\nabbix", "*.cs");
 
 
-## Metrics Items - Perf Metrics
-
-Perf Metrics implements a number of useful metrics such as rates, max, min and percentiles.
-
-"perf" is the substring for all configuration items.
-
-        [NabbixPerformanceMetricsItem("perf")]
-        public NabbixPerformanceMetrics PerfMetrics { get; } = new NabbixPerformanceMetrics();
-
-Configure the "perf_" items.
-![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_metric_config.png)
-
-View the item results.
-
-![](https://raw.githubusercontent.com/marksl/nabbix-docs/master/perf_metric_action.png)
-
-### All Perf configuration items
-
-Here is the full list of possible Perf Metric configuration items.
-* {prefix}_fifteen_minute_rate
-* {prefix}_five_minute_rate
-* {prefix}_one_minute_rate
-* {prefix}_mean_rate
-* {prefix}_meter_count
-* {prefix}_sample_max
-* {prefix}_sample_mean
-* {prefix}_sample_min
-* {prefix}_max
-* {prefix}_mean
-* {prefix}_min
-* {prefix}_percentile_75
-* {prefix}_percentile_90
-* {prefix}_percentile_95
-* {prefix}_percentile_99
-* {prefix}_currently_executing_count
-* {prefix}_oldest_request
-
-
-## Metrics Items - Size Metrics
-
-These measure the average size of a counter over time.
-
-        [NabbixSizeMetricsItem("size")]
-        public NabbixSizeMetrics SizeMetrics { get; } = new NabbixSizeMetrics();
-
 
 # Limitations
 
