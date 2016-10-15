@@ -100,9 +100,3 @@ Nabbix can monitor the number of files in a directory using the NabbixFileCount 
         [NabbixFileCountItem("csharp_files")]
         public NabbixFileCount NabbixFiles { get; } = new NabbixFileCount(@"C:\git\nabbix", "*.cs");
 
-
-
-# Limitations
-
-1. The documentation needs some work. This is a first draft.
-2. The Metrics Items collect samples for 60 seconds before purging samples from memory. This can result in very large memory usage for prolonged high rates of requests ~ 100,000+ requests per second. 
